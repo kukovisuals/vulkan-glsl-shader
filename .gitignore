@@ -4,6 +4,6 @@ out/
 
 *.spv
 
-CMakeUserPresets.json
+CMakePresets.json
 
 enc_temp_folder/
