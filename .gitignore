@@ -1,0 +1,9 @@
+.vs/
+
+out/ 
+
+*.spv
+
+CMakeUserPresets.json
+
+enc_temp_folder/
